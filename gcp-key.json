@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "customerlabs-demo",
+  "private_key_id": "0eafa448eb7d95f08ebbad3aa7d7e14daedfd2ac",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCLECKLErDUJVec\nx5kivdBYyq/aZNMdVkM/PaKHFlhddItgBBL+RZG4WQNz089NcwHC8kg3fEjujoPI\n+7L/0oTL/uFPxtNy/Y966twnl059McpDKzJGvkXgZfQ4/fbs6rmyNAYObOCxRqhp\n+aWMbuWOv562qdHrtprbYlFS9UgpX0nXzy1L5AbAEdMIphuOxS+cuGdw/8ZPp1dD\nM4JkI9Ttmb72wmx9sRbhv544wAXX6mDiQiisoiEBc+mFx/QIiGpKSJPUp2gXNyZM\nWm4LEMpzIL0jaQINPDun3curYl7RYR4bP+Qmx8K2RFEjf60uR9pANmmQE/jKb51N\nVb4+mIhDAgMBAAECggEACFqayKIBz2zC2589+tFOT9c1QzhlWlDRT15Dgjv8aPjU\nWptEDNRfEaT/SRkDThLHm090uSiVNQeIsS01rpqV8a9JF8LI9xJ2aRrsyNAVHf48\nuVZB+e/6QKW/SyEukUL0jtkDOCCgSuYEvgEKSeprjezC+xQukStyGBXK7uHfSOTi\n3GtqduCIaw7oO/gSnGR/Y6zzw2mYG5inq7FTbu8hLHJUflC5S5cR1QImoXye67ji\n+bQ2q3Ge1i5ddMZpeDRjcDEdoAObbHs9+EYThrc8FtB1QwaCibYFic4tIhPnIkSK\nF7sJcLRNh379aIC623oH8leIwjzSzt0SLkmwngYe4QKBgQDBncDs1DMyV8lOagzh\nRD7SA3wn/tgviMcFJHTrAr7NRmLblYV4pzzCOP9DfASbZQ6MrhtF0GepSiAj8MiG\nRB0XZqgsjN29OUgPIJt8Kjw20gLIIrBQSonGay/iuwy6JLhgYTi2KOZbzZQsPfu7\nheN2l7r0cIBarzsWrTL9wJf8cwKBgQC33p0eDPx/pHl2UoAXNn2JWTq5RwU470WL\nxh3olCRS6eV7XUHrbd8z8mzBwk7MjDsLPaIVJW07tjVt2vjpE/P2c7/ByRsMl6oi\nti3jliIZHuczp5aVySnC0nLOlmdhjvbgbpd1A9B7A7RP2G/DWN/4/or94kk6Hpgj\n1J5edFSg8QKBgDmPyPef7sicyMCDTuj5/SM63gKWBXe8Vk71E716x3cH4gQeY9wG\n/E1R3LIXgNciKD0y1fDfkLIH055by4H/Zha68mysRJApI3871n4HoHc74I/XoEt+\nnY9b9pSVv6bnm9krjky5xCKu78pncxvBJmrvmSlq+P388rg/LdW7GHR5AoGBAI7s\nDXkUYxjcwkVE76gbhQ1EPK9UEy0kYAy73PeyX2HLycNQxDK6XutEH2GlJhc9UY/1\nQo3pX7UwduuDcEPMbLA/XOjG562sHmWI8rabNroMGW8/b3/StBFqAC+xHX7p3+Co\nVjZw1pcoU/pUpNtVtBMZ2PRr9rukmGIRnWCSUE4hAoGBAIdJkLj09ag39f22F08y\new5RwPsLNZj3Aj93KrBzpcQN0xL/leTRaaVqQFkU8zHeb0AtevSz4SbwpPX95q33\nMPOnph+NOPY2bium9QH8WY7QWqWE5g1qXqXefe9JLCCQ//Xj3yMGr+F/lj/AOzBk\nIlrxZw+vUuqBaqzoMOxrPp3E\n-----END PRIVATE KEY-----\n",
+  "client_email": "dbt-service@customerlabs-demo.iam.gserviceaccount.com",
+  "client_id": "116340896208935439748",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dbt-service%40customerlabs-demo.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
